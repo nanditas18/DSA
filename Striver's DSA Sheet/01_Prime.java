@@ -1,6 +1,6 @@
 import java.util.*;
 
-class 01 {
+class Solution_01 {
     static void primeOrNot(int num) {
         int flag = 0;
         for (int i = 2; i * i < num; i++) {
