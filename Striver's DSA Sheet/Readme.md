@@ -41,6 +41,3 @@ I'm solving the sheet step by step and regularly updating this repository as I c
 | Sheet | Striver's A2Z DSA Sheet |
 | Progress | In Progress |
 
-My goal is not just to solve problems but to understand the underlying concepts, explore different approaches, and become better at problem-solving.
-
-*This repository is part of my DSA learning journey. Suggestions and improvements are always welcome.*
